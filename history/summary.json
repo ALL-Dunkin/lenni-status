@@ -4,7 +4,7 @@
     "url": "https://lenni.io",
     "icon": "https://icons.duckduckgo.com/ip3/lenni.io.ico",
     "slug": "lenni-website",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -12,8 +12,8 @@
     "uptimeYear": "100.00%",
     "time": 483,
     "timeDay": 555,
-    "timeWeek": 537,
-    "timeMonth": 492,
+    "timeWeek": 565,
+    "timeMonth": 491,
     "timeYear": 483,
     "dailyMinutesDown": {}
   },
@@ -30,8 +30,8 @@
     "uptimeYear": "100.00%",
     "time": 281,
     "timeDay": 199,
-    "timeWeek": 311,
-    "timeMonth": 287,
+    "timeWeek": 324,
+    "timeMonth": 294,
     "timeYear": 281,
     "dailyMinutesDown": {}
   }
